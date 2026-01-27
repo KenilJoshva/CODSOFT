@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="btnShare" type="id" />
+    <item name="btnFavorite" type="id" />
+    <item name="btnViewFavorites" type="id" />
+</resources>
